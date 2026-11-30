@@ -26,14 +26,25 @@ describe("the language priority (content/registry/language-priority.json; run no
     expect(priority.languages.map((l: { rank: number }) => l.rank)).toEqual(tags.map((_: string, i: number) => i + 1));
   });
 
-  it("orders by speakers, then countries; languages without figures come last", () => {
-    const rows: { speakers: number | null; countries: number }[] = priority.languages;
+  it("orders by continents, then countries, then speakers", () => {
+    const rows: { continents: number; countries: number; speakers: number | null }[] = priority.languages;
+    const key = (r: (typeof rows)[number]) => [r.continents, r.countries, r.speakers ?? -1];
     for (let i = 1; i < rows.length; i++) {
-      const a = rows[i - 1], b = rows[i];
-      if (a.speakers === null) expect(b.speakers).toBeNull();
-      else if (b.speakers !== null) expect(a.speakers > b.speakers || (a.speakers === b.speakers && a.countries >= b.countries)).toBe(true);
+      const [a, b] = [key(rows[i - 1]), key(rows[i])];
+      const first = a.findIndex((v, j) => v !== b[j]);
+      if (first >= 0) expect(a[first]).toBeGreaterThan(b[first]);
     }
     expect(priority.languages[0].tag).toBe("en");
+  });
+
+  it("counts continents from the countries where a language is official", () => {
+    const row = (tag: string) => priority.languages.find((l: { tag: string }) => l.tag === tag);
+    expect(row("en").continentNames).toEqual(["Africa", "Asia", "Europe", "Oceania", "North America", "South America"]);
+    expect(row("pt").continentNames).toEqual(["Africa", "Asia", "Europe", "South America"]);
+    for (const l of priority.languages) {
+      expect(l.continents).toBe(l.continentNames.length);
+      if (l.countries === 0) expect(l.continents).toBe(0);
+    }
   });
 
   it("matches tags to CLDR by language and script", () => {
