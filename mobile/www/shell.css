@@ -1,0 +1,175 @@
+/* The apps' own screens (index.html, offline.html), in the site's colours (src/app/globals.css). */
+:root {
+  color-scheme: light dark;
+  --paper: #faf7f0;
+  --paper-2: #f3eee2;
+  --card: #ffffff;
+  --ink: #172033;
+  --ink-2: #3d475c;
+  --muted: #5f6878;
+  --line: #e5ddcc;
+  --gold: #c58a1f;
+  --gold-ink: #85570f;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0c1120;
+    --paper-2: #111a2d;
+    --card: #151e33;
+    --ink: #efe9dc;
+    --ink-2: #cfc8b9;
+    --muted: #9aa3b6;
+    --line: #243049;
+    --gold: #eab54d;
+    --gold-ink: #f3c770;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", "Noto Sans Devanagari", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.mark {
+  width: 48px;
+  height: 48px;
+  flex: none;
+}
+.name {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.tagline {
+  margin: 0.15rem 0 0;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+.language {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 1.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.language select {
+  min-width: 0;
+  max-width: 60%;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem;
+}
+h1 {
+  margin: 2rem 0 0.75rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+}
+.subjects {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.subjects a {
+  display: block;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  background: var(--card);
+  color: inherit;
+  text-decoration: none;
+}
+.subjects a:active {
+  border-color: var(--gold);
+}
+.subjects strong {
+  display: block;
+  font-size: 1.05rem;
+}
+.subjects span {
+  display: block;
+  margin-top: 0.2rem;
+  color: var(--ink-2);
+  font-size: 0.92rem;
+}
+.notice {
+  margin: 1.5rem 0 0;
+  padding: 1rem;
+  border-radius: 0.9rem;
+  background: var(--paper-2);
+}
+.notice h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+.notice p,
+.screen p {
+  margin: 0.4rem 0 0;
+  color: var(--ink-2);
+}
+.button {
+  display: inline-block;
+  margin-top: 0.9rem;
+  padding: 0.75rem 1.3rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:disabled {
+  opacity: 0.6;
+}
+@media (prefers-color-scheme: dark) {
+  .button {
+    color: #0c1120;
+  }
+}
+.link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: var(--gold-ink);
+  font-weight: 600;
+}
+.screen {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.screen h1 {
+  margin-top: 1.25rem;
+}
+.small {
+  font-size: 0.9rem;
+  color: var(--muted);
+}

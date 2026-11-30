@@ -84,6 +84,32 @@ tests/               vitest suites
 docs/                architecture, curriculum, i18n, design, testing, licensing, roadmap
 ```
 
+## Mobile apps
+
+Lumenary Scientia is also an iOS app and an Android app ([Capacitor](https://capacitorjs.com) 8, app id `academy.lumenary.scientia`, in `ios/` and `android/`). They are online-first. The English export alone is about 1.6 GB, far too much to put in an app, so the apps open the live site, scientia.lumenary.academy, and carry only their own screens (`mobile/www/`):
+
+- **A start screen in the reader's language.** It lists the subjects that have pages, with their one-line descriptions, in any of the six locales: the one chosen there, else the device's. Each subject opens on the site in that language. The words, the subjects and the locales come from the site's own sources through `scripts/mobile-strings.mjs` → `mobile/www/data.js` (`npm run mobile:data`); `tests/mobile-shell.test.ts` fails while data.js is out of date. The apps' few strings of their own are in `mobile/strings.json`. Their non-English versions are unreviewed machine drafts, like the rest of the site's.
+- **An offline screen.** When a page cannot load for want of a connection, the apps show it with the page's address, and it opens that page again as soon as the device is back online, or on "Try again" (`ios/App/App/AppViewController.swift`, `android/…/OfflineAwareWebViewClient.java`). The site's own HTTP errors, such as its 404 page, are left to the site. Offline, the start screen says so instead of trying to load.
+- **Native chrome.** Links off the site (Lumenary Lingua and Prep, the source code) open in the system browser. The safe areas are kept by the web view, since the site does not use `viewport-fit=cover`. The apps also have a splash screen and the status bar, and on iOS you swipe from the edge to go back.
+- **Icons and splash screens:** `mobile/assets/`, drawn from `public/favicon.svg` (the SVG sources are in `mobile/assets/svg/`). `npm run mobile:icons` makes them into every size.
+
+```bash
+npm run mobile:sync    # data.js, then mobile/www and the plugins into ios/ and android/
+npx cap open ios       # Xcode (macOS); or: npx cap open android (Android Studio, JDK 21)
+```
+
+CI (`.github/workflows/mobile.yml`) builds a debug APK and an unsigned iOS simulator app on every push to `main`, and on every pull request that touches the apps or the sources of their start screen. The release jobs (TestFlight, and a signed Android App Bundle) run on pushes to `main` and manual runs once their secrets are set: `APPLE_TEAM_ID`, `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_KEY_P8_BASE64`; `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`.
+
+### Next: true offline, by downloadable subject packs
+
+The next step, not attempted yet, is lessons that work with no connection:
+
+1. **Packs from the CI build.** The CI build already exports every page. After it, a step would pack each subject in each locale (`/<locale>/<subject>/…`) as one archive: its pages, the `_next` assets those pages load, the KaTeX fonts, and a manifest of files with their hashes. It would publish the archives with the release, or on a static host beside the site, with an index listing each pack's size and version.
+2. **Downloads in the app.** The start screen would offer "Download for offline use" on each subject, showing its size. The app would fetch and check the archive, unpack it into its own storage, and update it when the index shows a newer version.
+3. **Serving the packs.** The app would serve the unpacked files at the site's own paths, the way Lumenary Lingua's app serves its bundled export: a custom `Router` on iOS, and `shouldInterceptRequest` on Android. An unpacked subject then opens offline, and anything else falls back to the live site.
+4. **Shared assets.** Each export carries its own build's `_next` assets, so packs from different builds cannot share them safely. Either a pack carries its own assets, at the cost of some duplication, or packs are only offered together, from the same build.
+5. **The parts that need a server or a big download.** The in-browser Python (Pyodide) and the Lean bundles are large. They would be packs of their own, and the lessons would say plainly when a part needs them.
+
 ## Documentation
 
 - [Architecture](docs/architecture.md) · [Design system](docs/design-system.md) · [Testing strategy](docs/testing.md) · [Courses (CS, EE, Robotics)](docs/courses.md)

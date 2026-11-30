@@ -1,0 +1,38 @@
+{
+  "en": {
+    "openSite": "Open the whole site",
+    "offlineTitle": "You are offline",
+    "offlineText": "The lessons are on scientia.lumenary.academy and need an internet connection. The page opens again by itself when you are back online.",
+    "back": "Back to the subjects"
+  },
+  "es": {
+    "openSite": "Abrir todo el sitio",
+    "offlineTitle": "No tienes conexión",
+    "offlineText": "Las lecciones están en scientia.lumenary.academy y necesitan conexión a internet. La página se abrirá de nuevo sola cuando vuelvas a estar en línea.",
+    "back": "Volver a las materias"
+  },
+  "ar": {
+    "openSite": "افتح الموقع كاملًا",
+    "offlineTitle": "أنت غير متصل بالإنترنت",
+    "offlineText": "الدروس موجودة على scientia.lumenary.academy وتحتاج إلى اتصال بالإنترنت. ستُفتح الصفحة من جديد تلقائيًا عند عودة الاتصال.",
+    "back": "العودة إلى المواد"
+  },
+  "hi": {
+    "openSite": "पूरी साइट खोलें",
+    "offlineTitle": "आप ऑफ़लाइन हैं",
+    "offlineText": "पाठ scientia.lumenary.academy पर हैं और उनके लिए इंटरनेट कनेक्शन चाहिए। कनेक्शन लौटते ही पेज अपने-आप फिर से खुल जाएगा।",
+    "back": "विषयों पर वापस जाएँ"
+  },
+  "zh-Hans": {
+    "openSite": "打开完整网站",
+    "offlineTitle": "你已离线",
+    "offlineText": "课程位于 scientia.lumenary.academy，需要互联网连接。恢复连接后，页面会自动重新打开。",
+    "back": "返回学科列表"
+  },
+  "sw": {
+    "openSite": "Fungua tovuti nzima",
+    "offlineTitle": "Huna mtandao",
+    "offlineText": "Masomo yako kwenye scientia.lumenary.academy na yanahitaji muunganisho wa intaneti. Ukurasa utafunguka tena wenyewe utakapounganishwa tena.",
+    "back": "Rudi kwenye masomo"
+  }
+}

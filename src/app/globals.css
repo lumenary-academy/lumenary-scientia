@@ -1,5 +1,9 @@
 @import "tailwindcss";
 @import "katex/dist/katex.min.css";
+/* The mobile apps (ios/, android/, mobile/) are not part of the site. */
+@source not "../../ios";
+@source not "../../android";
+@source not "../../mobile";
 
 /* ==========================================================================
    Lumenary Academy design system — tokens

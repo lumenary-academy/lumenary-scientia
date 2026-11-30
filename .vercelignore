@@ -11,3 +11,8 @@ playwright-report
 *.tsbuildinfo
 .env*.local
 .vercel
+# The mobile apps (see the README) are not part of the website.
+ios
+android
+mobile
+capacitor.config.ts
