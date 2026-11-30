@@ -18,6 +18,11 @@
  *   ui             src/i18n/messages/en.json → <locale>.json (missing keys only)
  *   glossary       content/registry/glossaries/en.json → <locale>.json (missing terms only)
  *
+ * Jobs are ordered by priority (interface strings and glossaries, course pages, then the first levels
+ * of every subject before later ones) and, within a priority, by language: each job carries its
+ * language's `languageRank` from content/registry/language-priority.json (most speakers first, from
+ * Unicode CLDR; scripts/language-priority.mjs), so volunteers reach the most people first.
+ *
  * A source hash is sha256 (first 12 hex characters) of the English body without its frontmatter
  * (lessons) or of the whole file (course.json), exactly as the site computes staleness.
  * Lumenary Lingua's courses are not translated: they are built in their own repository, each for one pair of languages.
@@ -75,6 +80,14 @@ function status(target, hash, kind) {
 
 /** Order: what most learners meet first comes first (lower is sooner). */
 const MATH_LEVELS = ["k2", "g3-5", "g6-8", "g9-12", "ug1", "ug2", "grad", "research"];
+
+/** Each language's rank in content/registry/language-priority.json (1 = most speakers). */
+export function languageRanks() {
+  const file = path.join(CONTENT, "registry/language-priority.json");
+  const ranks = new Map();
+  if (exists(file)) for (const l of JSON.parse(read(file)).languages) ranks.set(l.tag, l.rank);
+  return ranks;
+}
 
 export function translationJobs() {
   const locales = siteLocales().filter((l) => l !== "en");
@@ -176,7 +189,9 @@ export function translationJobs() {
   }
 
   for (const j of jobs) if (j.kind !== "ui" && j.kind !== "glossary") j.glossary = `content/registry/glossaries/${j.locale}.json`;
-  jobs.sort((a, b) => a.priority - b.priority || a.id.localeCompare(b.id));
+  const ranks = languageRanks();
+  for (const j of jobs) j.languageRank = ranks.get(j.locale) ?? 9999;
+  jobs.sort((a, b) => a.priority - b.priority || a.languageRank - b.languageRank || a.id.localeCompare(b.id));
   return { version: 1, locales, jobs };
 }
 

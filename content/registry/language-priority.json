@@ -1,0 +1,3280 @@
+{
+  "version": 1,
+  "source": {
+    "dataset": "Unicode CLDR, supplemental territoryInfo, territoryContainment (UN), likelySubtags and languageAlias",
+    "cldrVersion": "49",
+    "package": "cldr-core@49.0.0",
+    "url": "https://cldr.unicode.org/downloads/cldr-49"
+  },
+  "method": "speakers: Σ over CLDR territories of population × the language's populationPercent (first and second language), rounded to the nearest thousand; countries: UN member states where CLDR gives the language official or de facto official status; a tag CLDR aliases to a language in one country (prs = fa-AF, cnr = sr-ME) counts only there; order: speakers, then countries, then tag; languages CLDR has no figures for come last. Written by scripts/language-priority.mjs.",
+  "languages": [
+    {
+      "rank": 1,
+      "tag": "en",
+      "name": "English",
+      "speakers": 1733041000,
+      "countries": 60,
+      "countryCodes": [
+        "AG",
+        "AU",
+        "BB",
+        "BI",
+        "BS",
+        "BW",
+        "BZ",
+        "CA",
+        "CM",
+        "DM",
+        "ER",
+        "FJ",
+        "FM",
+        "GB",
+        "GD",
+        "GH",
+        "GM",
+        "GY",
+        "IE",
+        "IN",
+        "JM",
+        "KE",
+        "KI",
+        "KN",
+        "LC",
+        "LR",
+        "LS",
+        "MG",
+        "MH",
+        "MT",
+        "MU",
+        "MW",
+        "NA",
+        "NG",
+        "NR",
+        "NZ",
+        "PG",
+        "PH",
+        "PK",
+        "PW",
+        "RW",
+        "SB",
+        "SC",
+        "SD",
+        "SG",
+        "SL",
+        "SS",
+        "SZ",
+        "TO",
+        "TT",
+        "TV",
+        "TZ",
+        "UG",
+        "US",
+        "VC",
+        "VU",
+        "WS",
+        "ZA",
+        "ZM",
+        "ZW"
+      ],
+      "cldr": [
+        "en"
+      ],
+      "translationStatus": "canonical"
+    },
+    {
+      "rank": 2,
+      "tag": "zh-Hans",
+      "name": "Chinese (Simplified)",
+      "speakers": 1285540000,
+      "countries": 2,
+      "countryCodes": [
+        "CN",
+        "SG"
+      ],
+      "cldr": [
+        "zh"
+      ],
+      "translationStatus": "machine-draft"
+    },
+    {
+      "rank": 3,
+      "tag": "hi",
+      "name": "Hindi",
+      "speakers": 580318000,
+      "countries": 1,
+      "countryCodes": [
+        "IN"
+      ],
+      "cldr": [
+        "hi"
+      ],
+      "translationStatus": "machine-draft"
+    },
+    {
+      "rank": 4,
+      "tag": "es",
+      "name": "Spanish",
+      "speakers": 512399000,
+      "countries": 20,
+      "countryCodes": [
+        "AR",
+        "BO",
+        "CL",
+        "CO",
+        "CR",
+        "CU",
+        "DO",
+        "EC",
+        "ES",
+        "GQ",
+        "GT",
+        "HN",
+        "MX",
+        "NI",
+        "PA",
+        "PE",
+        "PY",
+        "SV",
+        "UY",
+        "VE"
+      ],
+      "cldr": [
+        "es"
+      ],
+      "translationStatus": "machine-draft"
+    },
+    {
+      "rank": 5,
+      "tag": "ar",
+      "name": "Arabic (Modern Standard)",
+      "speakers": 378793000,
+      "countries": 24,
+      "countryCodes": [
+        "AE",
+        "BH",
+        "DJ",
+        "DZ",
+        "EG",
+        "ER",
+        "IL",
+        "IQ",
+        "JO",
+        "KM",
+        "KW",
+        "LB",
+        "LY",
+        "MA",
+        "MR",
+        "OM",
+        "QA",
+        "SA",
+        "SD",
+        "SO",
+        "SY",
+        "TD",
+        "TN",
+        "YE"
+      ],
+      "cldr": [
+        "ar"
+      ],
+      "translationStatus": "machine-draft"
+    },
+    {
+      "rank": 6,
+      "tag": "fr",
+      "name": "French",
+      "speakers": 332956000,
+      "countries": 33,
+      "countryCodes": [
+        "BE",
+        "BF",
+        "BI",
+        "BJ",
+        "CA",
+        "CD",
+        "CF",
+        "CG",
+        "CH",
+        "CI",
+        "CM",
+        "DJ",
+        "DZ",
+        "FR",
+        "GA",
+        "GN",
+        "GQ",
+        "HT",
+        "KM",
+        "LU",
+        "MA",
+        "MC",
+        "MG",
+        "ML",
+        "MU",
+        "NE",
+        "RW",
+        "SC",
+        "SN",
+        "TD",
+        "TG",
+        "TN",
+        "VU"
+      ],
+      "cldr": [
+        "fr"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 7,
+      "tag": "ur",
+      "name": "Urdu",
+      "speakers": 313093000,
+      "countries": 1,
+      "countryCodes": [
+        "PK"
+      ],
+      "cldr": [
+        "ur"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 8,
+      "tag": "bn",
+      "name": "Bengali",
+      "speakers": 279972000,
+      "countries": 1,
+      "countryCodes": [
+        "BD"
+      ],
+      "cldr": [
+        "bn"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 9,
+      "tag": "pt",
+      "name": "Portuguese",
+      "speakers": 249464000,
+      "countries": 9,
+      "countryCodes": [
+        "AO",
+        "BR",
+        "CV",
+        "GQ",
+        "GW",
+        "MZ",
+        "PT",
+        "ST",
+        "TL"
+      ],
+      "cldr": [
+        "pt"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 10,
+      "tag": "ru",
+      "name": "Russian",
+      "speakers": 208193000,
+      "countries": 5,
+      "countryCodes": [
+        "BY",
+        "KG",
+        "KZ",
+        "RU",
+        "UA"
+      ],
+      "cldr": [
+        "ru"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 11,
+      "tag": "sw",
+      "name": "Swahili",
+      "speakers": 194102000,
+      "countries": 3,
+      "countryCodes": [
+        "KE",
+        "TZ",
+        "UG"
+      ],
+      "cldr": [
+        "sw"
+      ],
+      "translationStatus": "machine-draft"
+    },
+    {
+      "rank": 12,
+      "tag": "id",
+      "name": "Indonesian",
+      "speakers": 180640000,
+      "countries": 1,
+      "countryCodes": [
+        "ID"
+      ],
+      "cldr": [
+        "id"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 13,
+      "tag": "pa-Arab",
+      "name": "Punjabi (Shahmukhi)",
+      "speakers": 176655000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "pa_Arab"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 14,
+      "tag": "de",
+      "name": "German",
+      "speakers": 142986000,
+      "countries": 6,
+      "countryCodes": [
+        "AT",
+        "BE",
+        "CH",
+        "DE",
+        "LI",
+        "LU"
+      ],
+      "cldr": [
+        "de"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 15,
+      "tag": "ja",
+      "name": "Japanese",
+      "speakers": 117645000,
+      "countries": 1,
+      "countryCodes": [
+        "JP"
+      ],
+      "cldr": [
+        "ja"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 16,
+      "tag": "te",
+      "name": "Telugu",
+      "speakers": 101457000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "te"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 17,
+      "tag": "mr",
+      "name": "Marathi",
+      "speakers": 98639000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "mr"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 18,
+      "tag": "jv",
+      "name": "Javanese",
+      "speakers": 96236000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "jv"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 19,
+      "tag": "vi",
+      "name": "Vietnamese",
+      "speakers": 92371000,
+      "countries": 1,
+      "countryCodes": [
+        "VN"
+      ],
+      "cldr": [
+        "vi"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 20,
+      "tag": "ta",
+      "name": "Tamil",
+      "speakers": 90777000,
+      "countries": 2,
+      "countryCodes": [
+        "LK",
+        "SG"
+      ],
+      "cldr": [
+        "ta"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 21,
+      "tag": "fa",
+      "name": "Persian",
+      "speakers": 89208000,
+      "countries": 2,
+      "countryCodes": [
+        "AF",
+        "IR"
+      ],
+      "cldr": [
+        "fa"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 22,
+      "tag": "wuu",
+      "name": "Wu Chinese",
+      "variantOf": "zh-Hans",
+      "speakers": 84962000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "wuu"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 23,
+      "tag": "tr",
+      "name": "Turkish",
+      "speakers": 82420000,
+      "countries": 2,
+      "countryCodes": [
+        "CY",
+        "TR"
+      ],
+      "cldr": [
+        "tr"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 24,
+      "tag": "yue",
+      "name": "Cantonese",
+      "variantOf": "zh-Hant",
+      "speakers": 81659000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "yue"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 25,
+      "tag": "ko",
+      "name": "Korean",
+      "speakers": 79279000,
+      "countries": 2,
+      "countryCodes": [
+        "KP",
+        "KR"
+      ],
+      "cldr": [
+        "ko"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 26,
+      "tag": "fil",
+      "name": "Filipino",
+      "speakers": 73355000,
+      "countries": 1,
+      "countryCodes": [
+        "PH"
+      ],
+      "cldr": [
+        "fil"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 27,
+      "tag": "arz",
+      "name": "Egyptian Arabic",
+      "variantOf": "ar",
+      "speakers": 71198000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "arz"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 28,
+      "tag": "it",
+      "name": "Italian",
+      "speakers": 70475000,
+      "countries": 3,
+      "countryCodes": [
+        "CH",
+        "IT",
+        "SM"
+      ],
+      "cldr": [
+        "it"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 29,
+      "tag": "gu",
+      "name": "Gujarati",
+      "speakers": 65626000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "gu"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 30,
+      "tag": "ps",
+      "name": "Pashto",
+      "speakers": 58063000,
+      "countries": 1,
+      "countryCodes": [
+        "AF"
+      ],
+      "cldr": [
+        "ps"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 31,
+      "tag": "th",
+      "name": "Thai",
+      "speakers": 55979000,
+      "countries": 1,
+      "countryCodes": [
+        "TH"
+      ],
+      "cldr": [
+        "th"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 32,
+      "tag": "kn",
+      "name": "Kannada",
+      "speakers": 52138000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "kn"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 33,
+      "tag": "pcm",
+      "name": "Nigerian Pidgin",
+      "speakers": 49717000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "pcm"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 34,
+      "tag": "ml",
+      "name": "Malayalam",
+      "speakers": 45936000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ml"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 35,
+      "tag": "or",
+      "name": "Odia",
+      "speakers": 45092000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "or"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 36,
+      "tag": "apc",
+      "name": "Levantine Arabic",
+      "variantOf": "ar",
+      "speakers": 43683000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "apc"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 37,
+      "tag": "pa",
+      "name": "Punjabi (Gurmukhi)",
+      "speakers": 42963000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "pa"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 38,
+      "tag": "ha",
+      "name": "Hausa",
+      "speakers": 41875000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ha"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 39,
+      "tag": "sd",
+      "name": "Sindhi",
+      "speakers": 41518000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "sd"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 40,
+      "tag": "pl",
+      "name": "Polish",
+      "speakers": 41501000,
+      "countries": 1,
+      "countryCodes": [
+        "PL"
+      ],
+      "cldr": [
+        "pl"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 41,
+      "tag": "am",
+      "name": "Amharic",
+      "speakers": 39177000,
+      "countries": 1,
+      "countryCodes": [
+        "ET"
+      ],
+      "cldr": [
+        "am"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 42,
+      "tag": "zh-Hant",
+      "name": "Chinese (Traditional)",
+      "speakers": 39078000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "zh_Hant"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 43,
+      "tag": "arq",
+      "name": "Algerian Arabic",
+      "variantOf": "ar",
+      "speakers": 39029000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "arq"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 44,
+      "tag": "om",
+      "name": "Oromo",
+      "speakers": 38264000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "om"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 45,
+      "tag": "my",
+      "name": "Burmese",
+      "speakers": 37172000,
+      "countries": 1,
+      "countryCodes": [
+        "MM"
+      ],
+      "cldr": [
+        "my"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 46,
+      "tag": "ms",
+      "name": "Malay",
+      "speakers": 37100000,
+      "countries": 3,
+      "countryCodes": [
+        "BN",
+        "MY",
+        "SG"
+      ],
+      "cldr": [
+        "ms"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 47,
+      "tag": "bho",
+      "name": "Bhojpuri",
+      "speakers": 34639000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "bho"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 48,
+      "tag": "su",
+      "name": "Sundanese",
+      "speakers": 33787000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "su"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 49,
+      "tag": "nl",
+      "name": "Dutch",
+      "speakers": 32855000,
+      "countries": 3,
+      "countryCodes": [
+        "BE",
+        "NL",
+        "SR"
+      ],
+      "cldr": [
+        "nl"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 50,
+      "tag": "hak",
+      "name": "Hakka Chinese",
+      "speakers": 32828000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "hak"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 51,
+      "tag": "ary",
+      "name": "Moroccan Arabic",
+      "variantOf": "ar",
+      "speakers": 32527000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ary"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 52,
+      "tag": "uz",
+      "name": "Uzbek",
+      "speakers": 31801000,
+      "countries": 1,
+      "countryCodes": [
+        "UZ"
+      ],
+      "cldr": [
+        "uz"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 53,
+      "tag": "yo",
+      "name": "Yoruba",
+      "speakers": 31762000,
+      "countries": 1,
+      "countryCodes": [
+        "NG"
+      ],
+      "cldr": [
+        "yo"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 54,
+      "tag": "apd",
+      "name": "Sudanese Arabic",
+      "variantOf": "ar",
+      "speakers": 30785000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "apd"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 55,
+      "tag": "ig",
+      "name": "Igbo",
+      "speakers": 30777000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ig"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 56,
+      "tag": "skr",
+      "name": "Saraiki",
+      "speakers": 30284000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "skr"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 57,
+      "tag": "ceb",
+      "name": "Cebuano",
+      "speakers": 28386000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ceb"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 58,
+      "tag": "awa",
+      "name": "Awadhi",
+      "speakers": 27458000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "awa"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 59,
+      "tag": "nan",
+      "name": "Min Nan Chinese",
+      "speakers": 27254000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "nan"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 60,
+      "tag": "mg",
+      "name": "Malagasy",
+      "speakers": 26507000,
+      "countries": 1,
+      "countryCodes": [
+        "MG"
+      ],
+      "cldr": [
+        "mg"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 61,
+      "tag": "uk",
+      "name": "Ukrainian",
+      "speakers": 24728000,
+      "countries": 1,
+      "countryCodes": [
+        "UA"
+      ],
+      "cldr": [
+        "uk"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 62,
+      "tag": "ne",
+      "name": "Nepali",
+      "speakers": 21735000,
+      "countries": 1,
+      "countryCodes": [
+        "NP"
+      ],
+      "cldr": [
+        "ne"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 63,
+      "tag": "mai",
+      "name": "Maithili",
+      "speakers": 20333000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "mai"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 64,
+      "tag": "prs",
+      "name": "Dari",
+      "variantOf": "fa",
+      "speakers": 20061000,
+      "countries": 1,
+      "countryCodes": [
+        "AF"
+      ],
+      "cldr": [
+        "fa@AF"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 65,
+      "tag": "ro",
+      "name": "Romanian",
+      "speakers": 20044000,
+      "countries": 2,
+      "countryCodes": [
+        "MD",
+        "RO"
+      ],
+      "cldr": [
+        "ro"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 66,
+      "tag": "ny",
+      "name": "Chichewa (Nyanja)",
+      "speakers": 18856000,
+      "countries": 1,
+      "countryCodes": [
+        "MW"
+      ],
+      "cldr": [
+        "ny"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 67,
+      "tag": "so",
+      "name": "Somali",
+      "speakers": 18631000,
+      "countries": 1,
+      "countryCodes": [
+        "SO"
+      ],
+      "cldr": [
+        "so"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 68,
+      "tag": "as",
+      "name": "Assamese",
+      "speakers": 18319000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "as"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 69,
+      "tag": "mag",
+      "name": "Magahi",
+      "speakers": 16910000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "mag"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 70,
+      "tag": "hne",
+      "name": "Chhattisgarhi",
+      "speakers": 15500000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "hne"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 71,
+      "tag": "km",
+      "name": "Khmer",
+      "speakers": 15187000,
+      "countries": 1,
+      "countryCodes": [
+        "KH"
+      ],
+      "cldr": [
+        "km"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 72,
+      "tag": "zu",
+      "name": "Zulu",
+      "speakers": 14969000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "zu"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 73,
+      "tag": "si",
+      "name": "Sinhala",
+      "speakers": 14948000,
+      "countries": 1,
+      "countryCodes": [
+        "LK"
+      ],
+      "cldr": [
+        "si"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 74,
+      "tag": "sn",
+      "name": "Shona",
+      "speakers": 13892000,
+      "countries": 1,
+      "countryCodes": [
+        "ZW"
+      ],
+      "cldr": [
+        "sn"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 75,
+      "tag": "ak",
+      "name": "Akan",
+      "speakers": 13490000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ak"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 76,
+      "tag": "sv",
+      "name": "Swedish",
+      "speakers": 13338000,
+      "countries": 2,
+      "countryCodes": [
+        "FI",
+        "SE"
+      ],
+      "cldr": [
+        "sv"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 77,
+      "tag": "kk",
+      "name": "Kazakh",
+      "speakers": 13249000,
+      "countries": 1,
+      "countryCodes": [
+        "KZ"
+      ],
+      "cldr": [
+        "kk"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 78,
+      "tag": "cs",
+      "name": "Czech",
+      "speakers": 13236000,
+      "countries": 1,
+      "countryCodes": [
+        "CZ"
+      ],
+      "cldr": [
+        "cs"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 79,
+      "tag": "wo",
+      "name": "Wolof",
+      "speakers": 13203000,
+      "countries": 1,
+      "countryCodes": [
+        "SN"
+      ],
+      "cldr": [
+        "wo"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 80,
+      "tag": "hu",
+      "name": "Hungarian",
+      "speakers": 12313000,
+      "countries": 1,
+      "countryCodes": [
+        "HU"
+      ],
+      "cldr": [
+        "hu"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 81,
+      "tag": "el",
+      "name": "Greek",
+      "speakers": 12249000,
+      "countries": 2,
+      "countryCodes": [
+        "CY",
+        "GR"
+      ],
+      "cldr": [
+        "el"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 82,
+      "tag": "rw",
+      "name": "Kinyarwanda",
+      "speakers": 11963000,
+      "countries": 1,
+      "countryCodes": [
+        "RW"
+      ],
+      "cldr": [
+        "rw"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 83,
+      "tag": "qu",
+      "name": "Quechua",
+      "speakers": 11943000,
+      "countries": 3,
+      "countryCodes": [
+        "BO",
+        "EC",
+        "PE"
+      ],
+      "cldr": [
+        "qu"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 84,
+      "tag": "ilo",
+      "name": "Ilocano",
+      "speakers": 11355000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ilo"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 85,
+      "tag": "lua",
+      "name": "Luba-Lulua",
+      "speakers": 11079000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "lua"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 86,
+      "tag": "ti",
+      "name": "Tigrinya",
+      "speakers": 10930000,
+      "countries": 1,
+      "countryCodes": [
+        "ER"
+      ],
+      "cldr": [
+        "ti"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 87,
+      "tag": "xh",
+      "name": "Xhosa",
+      "speakers": 10902000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "xh"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 88,
+      "tag": "aeb",
+      "name": "Tunisian Arabic",
+      "variantOf": "ar",
+      "speakers": 10844000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "aeb"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 89,
+      "tag": "tg",
+      "name": "Tajik",
+      "speakers": 10619000,
+      "countries": 1,
+      "countryCodes": [
+        "TJ"
+      ],
+      "cldr": [
+        "tg"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 90,
+      "tag": "bm",
+      "name": "Bambara",
+      "speakers": 10116000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "bm"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 91,
+      "tag": "az",
+      "name": "Azerbaijani",
+      "speakers": 10101000,
+      "countries": 1,
+      "countryCodes": [
+        "AZ"
+      ],
+      "cldr": [
+        "az"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 92,
+      "tag": "af",
+      "name": "Afrikaans",
+      "speakers": 9966000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "af"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 93,
+      "tag": "hil",
+      "name": "Hiligaynon",
+      "speakers": 9935000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "hil"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 94,
+      "tag": "ki",
+      "name": "Kikuyu",
+      "speakers": 9902000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ki"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 95,
+      "tag": "ht",
+      "name": "Haitian Creole",
+      "speakers": 9521000,
+      "countries": 1,
+      "countryCodes": [
+        "HT"
+      ],
+      "cldr": [
+        "ht"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 96,
+      "tag": "he",
+      "name": "Hebrew",
+      "speakers": 9403000,
+      "countries": 1,
+      "countryCodes": [
+        "IL"
+      ],
+      "cldr": [
+        "he"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 97,
+      "tag": "mey",
+      "name": "Hassaniya Arabic",
+      "variantOf": "ar",
+      "speakers": 9244000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "mey"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 98,
+      "tag": "mos",
+      "name": "Mossi",
+      "speakers": 9217000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "mos"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 99,
+      "tag": "ff",
+      "name": "Fula",
+      "speakers": 8956000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ff"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 100,
+      "tag": "bal",
+      "name": "Balochi",
+      "speakers": 8751000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "bal"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 101,
+      "tag": "kri",
+      "name": "Krio",
+      "speakers": 8665000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "kri"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 102,
+      "tag": "rn",
+      "name": "Kirundi",
+      "speakers": 8562000,
+      "countries": 1,
+      "countryCodes": [
+        "BI"
+      ],
+      "cldr": [
+        "rn"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 103,
+      "tag": "syl",
+      "name": "Sylheti",
+      "speakers": 8435000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "syl"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 104,
+      "tag": "zgh",
+      "name": "Standard Moroccan Tamazight",
+      "speakers": 8225000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "zgh"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 105,
+      "tag": "ca",
+      "name": "Catalan",
+      "speakers": 8219000,
+      "countries": 1,
+      "countryCodes": [
+        "AD"
+      ],
+      "cldr": [
+        "ca"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 106,
+      "tag": "ug",
+      "name": "Uyghur",
+      "speakers": 7791000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ug"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 107,
+      "tag": "sat",
+      "name": "Santali",
+      "speakers": 7750000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "sat"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 108,
+      "tag": "sr-Latn",
+      "name": "Serbian (Latin)",
+      "speakers": 7710000,
+      "countries": 3,
+      "countryCodes": [
+        "BA",
+        "ME",
+        "RS"
+      ],
+      "cldr": [
+        "sr_Latn"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 109,
+      "tag": "bg",
+      "name": "Bulgarian",
+      "speakers": 7684000,
+      "countries": 1,
+      "countryCodes": [
+        "BG"
+      ],
+      "cldr": [
+        "bg"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 110,
+      "tag": "dyu",
+      "name": "Dyula",
+      "speakers": 7374000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "dyu"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 111,
+      "tag": "da",
+      "name": "Danish",
+      "speakers": 7248000,
+      "countries": 1,
+      "countryCodes": [
+        "DK"
+      ],
+      "cldr": [
+        "da"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 112,
+      "tag": "ku",
+      "name": "Kurdish (Kurmanji)",
+      "speakers": 7215000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ku"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 113,
+      "tag": "sr",
+      "name": "Serbian (Cyrillic)",
+      "speakers": 7190000,
+      "countries": 2,
+      "countryCodes": [
+        "BA",
+        "RS"
+      ],
+      "cldr": [
+        "sr"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 114,
+      "tag": "tk",
+      "name": "Turkmen",
+      "speakers": 7178000,
+      "countries": 1,
+      "countryCodes": [
+        "TM"
+      ],
+      "cldr": [
+        "tk"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 115,
+      "tag": "tpi",
+      "name": "Tok Pisin",
+      "speakers": 7133000,
+      "countries": 1,
+      "countryCodes": [
+        "PG"
+      ],
+      "cldr": [
+        "tpi"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 116,
+      "tag": "bem",
+      "name": "Bemba",
+      "speakers": 7072000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "bem"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 117,
+      "tag": "st",
+      "name": "Sesotho",
+      "speakers": 6958000,
+      "countries": 1,
+      "countryCodes": [
+        "LS"
+      ],
+      "cldr": [
+        "st"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 118,
+      "tag": "sk",
+      "name": "Slovak",
+      "speakers": 6810000,
+      "countries": 1,
+      "countryCodes": [
+        "SK"
+      ],
+      "cldr": [
+        "sk"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 119,
+      "tag": "sq",
+      "name": "Albanian",
+      "speakers": 6799000,
+      "countries": 1,
+      "countryCodes": [
+        "AL"
+      ],
+      "cldr": [
+        "sq"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 120,
+      "tag": "hr",
+      "name": "Croatian",
+      "speakers": 6791000,
+      "countries": 2,
+      "countryCodes": [
+        "BA",
+        "HR"
+      ],
+      "cldr": [
+        "hr"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 121,
+      "tag": "tn",
+      "name": "Setswana",
+      "speakers": 6529000,
+      "countries": 1,
+      "countryCodes": [
+        "BW"
+      ],
+      "cldr": [
+        "tn"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 122,
+      "tag": "lg",
+      "name": "Luganda",
+      "speakers": 6407000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "lg"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 123,
+      "tag": "ks",
+      "name": "Kashmiri",
+      "speakers": 5952000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ks"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 124,
+      "tag": "fi",
+      "name": "Finnish",
+      "speakers": 5787000,
+      "countries": 1,
+      "countryCodes": [
+        "FI"
+      ],
+      "cldr": [
+        "fi"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 125,
+      "tag": "luo",
+      "name": "Dholuo",
+      "speakers": 5708000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "luo"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 126,
+      "tag": "nso",
+      "name": "Northern Sotho (Sepedi)",
+      "speakers": 5682000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "nso"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 127,
+      "tag": "ckb",
+      "name": "Central Kurdish (Sorani)",
+      "speakers": 5607000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ckb"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 128,
+      "tag": "nb",
+      "name": "Norwegian Bokmål",
+      "speakers": 5511000,
+      "countries": 1,
+      "countryCodes": [
+        "NO"
+      ],
+      "cldr": [
+        "nb"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 129,
+      "tag": "lo",
+      "name": "Lao",
+      "speakers": 5488000,
+      "countries": 1,
+      "countryCodes": [
+        "LA"
+      ],
+      "cldr": [
+        "lo"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 130,
+      "tag": "hy",
+      "name": "Armenian",
+      "speakers": 5444000,
+      "countries": 1,
+      "countryCodes": [
+        "AM"
+      ],
+      "cldr": [
+        "hy"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 131,
+      "tag": "ee",
+      "name": "Ewe",
+      "speakers": 5321000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ee"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 132,
+      "tag": "ts",
+      "name": "Tsonga",
+      "speakers": 5314000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ts"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 133,
+      "tag": "gn",
+      "name": "Guaraní",
+      "speakers": 5268000,
+      "countries": 1,
+      "countryCodes": [
+        "PY"
+      ],
+      "cldr": [
+        "gn"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 134,
+      "tag": "kok",
+      "name": "Konkani",
+      "speakers": 4509000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "kok"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 135,
+      "tag": "ka",
+      "name": "Georgian",
+      "speakers": 4409000,
+      "countries": 1,
+      "countryCodes": [
+        "GE"
+      ],
+      "cldr": [
+        "ka"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 136,
+      "tag": "za",
+      "name": "Zhuang",
+      "speakers": 4390000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "za"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 137,
+      "tag": "ln",
+      "name": "Lingala",
+      "speakers": 3987000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ln"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 138,
+      "tag": "bs",
+      "name": "Bosnian",
+      "speakers": 3761000,
+      "countries": 1,
+      "countryCodes": [
+        "BA"
+      ],
+      "cldr": [
+        "bs"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 139,
+      "tag": "kab",
+      "name": "Kabyle",
+      "speakers": 3668000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "kab"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 140,
+      "tag": "sus",
+      "name": "Susu",
+      "speakers": 3630000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "sus"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 141,
+      "tag": "tt",
+      "name": "Tatar",
+      "speakers": 3380000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "tt"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 142,
+      "tag": "gl",
+      "name": "Galician",
+      "speakers": 3324000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "gl"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 143,
+      "tag": "bo",
+      "name": "Tibetan",
+      "speakers": 3062000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "bo"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 144,
+      "tag": "mn",
+      "name": "Mongolian",
+      "speakers": 3057000,
+      "countries": 1,
+      "countryCodes": [
+        "MN"
+      ],
+      "cldr": [
+        "mn"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 145,
+      "tag": "be",
+      "name": "Belarusian",
+      "speakers": 3054000,
+      "countries": 1,
+      "countryCodes": [
+        "BY"
+      ],
+      "cldr": [
+        "be"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 146,
+      "tag": "ay",
+      "name": "Aymara",
+      "speakers": 2984000,
+      "countries": 1,
+      "countryCodes": [
+        "BO"
+      ],
+      "cldr": [
+        "ay"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 147,
+      "tag": "ky",
+      "name": "Kyrgyz",
+      "speakers": 2963000,
+      "countries": 1,
+      "countryCodes": [
+        "KG"
+      ],
+      "cldr": [
+        "ky"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 148,
+      "tag": "doi",
+      "name": "Dogri",
+      "speakers": 2818000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "doi"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 149,
+      "tag": "sg",
+      "name": "Sango",
+      "speakers": 2769000,
+      "countries": 1,
+      "countryCodes": [
+        "CF"
+      ],
+      "cldr": [
+        "sg"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 150,
+      "tag": "jam",
+      "name": "Jamaican Creole",
+      "speakers": 2683000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "jam"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 151,
+      "tag": "lt",
+      "name": "Lithuanian",
+      "speakers": 2405000,
+      "countries": 1,
+      "countryCodes": [
+        "LT"
+      ],
+      "cldr": [
+        "lt"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 152,
+      "tag": "ss",
+      "name": "Swati",
+      "speakers": 2346000,
+      "countries": 1,
+      "countryCodes": [
+        "SZ"
+      ],
+      "cldr": [
+        "ss"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 153,
+      "tag": "aa",
+      "name": "Afar",
+      "speakers": 2306000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "aa"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 154,
+      "tag": "nd",
+      "name": "Northern Ndebele",
+      "speakers": 2058000,
+      "countries": 1,
+      "countryCodes": [
+        "ZW"
+      ],
+      "cldr": [
+        "nd"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 155,
+      "tag": "oc",
+      "name": "Occitan",
+      "speakers": 2056000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "oc"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 156,
+      "tag": "brx",
+      "name": "Bodo",
+      "speakers": 1973000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "brx"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 157,
+      "tag": "sl",
+      "name": "Slovenian",
+      "speakers": 1967000,
+      "countries": 1,
+      "countryCodes": [
+        "SI"
+      ],
+      "cldr": [
+        "sl"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 158,
+      "tag": "kg",
+      "name": "Kongo",
+      "speakers": 1731000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "kg"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 159,
+      "tag": "mk",
+      "name": "Macedonian",
+      "speakers": 1613000,
+      "countries": 1,
+      "countryCodes": [
+        "MK"
+      ],
+      "cldr": [
+        "mk"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 160,
+      "tag": "quc",
+      "name": "Kʼicheʼ",
+      "speakers": 1570000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "quc"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 161,
+      "tag": "mni",
+      "name": "Manipuri (Meitei)",
+      "speakers": 1569000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "mni"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 162,
+      "tag": "ce",
+      "name": "Chechen",
+      "speakers": 1549000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ce"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 163,
+      "tag": "ve",
+      "name": "Venda",
+      "speakers": 1500000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ve"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 164,
+      "tag": "nn",
+      "name": "Norwegian Nynorsk",
+      "speakers": 1377000,
+      "countries": 1,
+      "countryCodes": [
+        "NO"
+      ],
+      "cldr": [
+        "nn"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 165,
+      "tag": "ga",
+      "name": "Irish",
+      "speakers": 1254000,
+      "countries": 1,
+      "countryCodes": [
+        "IE"
+      ],
+      "cldr": [
+        "ga"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 166,
+      "tag": "mfe",
+      "name": "Mauritian Creole",
+      "speakers": 1179000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "mfe"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 167,
+      "tag": "ba",
+      "name": "Bashkir",
+      "speakers": 1127000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ba"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 168,
+      "tag": "lv",
+      "name": "Latvian",
+      "speakers": 1099000,
+      "countries": 1,
+      "countryCodes": [
+        "LV"
+      ],
+      "cldr": [
+        "lv"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 169,
+      "tag": "eu",
+      "name": "Basque",
+      "speakers": 1034000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "eu"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 170,
+      "tag": "nr",
+      "name": "Southern Ndebele",
+      "speakers": 967000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "nr"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 171,
+      "tag": "cy",
+      "name": "Welsh",
+      "speakers": 921000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "cy"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 172,
+      "tag": "yi",
+      "name": "Yiddish",
+      "speakers": 916000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "yi"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 173,
+      "tag": "tet",
+      "name": "Tetum",
+      "speakers": 889000,
+      "countries": 1,
+      "countryCodes": [
+        "TL"
+      ],
+      "cldr": [
+        "tet"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 174,
+      "tag": "yua",
+      "name": "Yucatec Maya",
+      "speakers": 876000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "yua"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 175,
+      "tag": "et",
+      "name": "Estonian",
+      "speakers": 854000,
+      "countries": 1,
+      "countryCodes": [
+        "EE"
+      ],
+      "cldr": [
+        "et"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 176,
+      "tag": "fy",
+      "name": "West Frisian",
+      "speakers": 764000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "fy"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 177,
+      "tag": "cnr",
+      "name": "Montenegrin",
+      "speakers": 600000,
+      "countries": 1,
+      "countryCodes": [
+        "ME"
+      ],
+      "cldr": [
+        "sr@ME",
+        "sr_Latn@ME"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 178,
+      "tag": "pis",
+      "name": "Pijin",
+      "speakers": 596000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "pis"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 179,
+      "tag": "br",
+      "name": "Breton",
+      "speakers": 568000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "br"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 180,
+      "tag": "kea",
+      "name": "Kabuverdianu",
+      "speakers": 556000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "kea"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 181,
+      "tag": "mt",
+      "name": "Maltese",
+      "speakers": 470000,
+      "countries": 1,
+      "countryCodes": [
+        "MT"
+      ],
+      "cldr": [
+        "mt"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 182,
+      "tag": "lb",
+      "name": "Luxembourgish",
+      "speakers": 450000,
+      "countries": 1,
+      "countryCodes": [
+        "LU"
+      ],
+      "cldr": [
+        "lb"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 183,
+      "tag": "srn",
+      "name": "Sranan Tongo",
+      "speakers": 440000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "srn"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 184,
+      "tag": "dz",
+      "name": "Dzongkha",
+      "speakers": 419000,
+      "countries": 1,
+      "countryCodes": [
+        "BT"
+      ],
+      "cldr": [
+        "dz"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 185,
+      "tag": "sah",
+      "name": "Sakha (Yakut)",
+      "speakers": 394000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "sah"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 186,
+      "tag": "hif",
+      "name": "Fiji Hindi",
+      "speakers": 390000,
+      "countries": 1,
+      "countryCodes": [
+        "FJ"
+      ],
+      "cldr": [
+        "hif"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 187,
+      "tag": "dv",
+      "name": "Dhivehi",
+      "speakers": 385000,
+      "countries": 1,
+      "countryCodes": [
+        "MV"
+      ],
+      "cldr": [
+        "dv"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 188,
+      "tag": "fj",
+      "name": "Fijian",
+      "speakers": 371000,
+      "countries": 1,
+      "countryCodes": [
+        "FJ"
+      ],
+      "cldr": [
+        "fj"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 189,
+      "tag": "is",
+      "name": "Icelandic",
+      "speakers": 364000,
+      "countries": 1,
+      "countryCodes": [
+        "IS"
+      ],
+      "cldr": [
+        "is"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 190,
+      "tag": "zdj",
+      "name": "Comorian (Shingazidja)",
+      "speakers": 333000,
+      "countries": 1,
+      "countryCodes": [
+        "KM"
+      ],
+      "cldr": [
+        "zdj"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 191,
+      "tag": "bi",
+      "name": "Bislama",
+      "speakers": 286000,
+      "countries": 1,
+      "countryCodes": [
+        "VU"
+      ],
+      "cldr": [
+        "bi"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 192,
+      "tag": "arn",
+      "name": "Mapudungun",
+      "speakers": 280000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "arn"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 193,
+      "tag": "sm",
+      "name": "Samoan",
+      "speakers": 253000,
+      "countries": 1,
+      "countryCodes": [
+        "WS"
+      ],
+      "cldr": [
+        "sm"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 194,
+      "tag": "pap",
+      "name": "Papiamento",
+      "speakers": 217000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "pap"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 195,
+      "tag": "ho",
+      "name": "Hiri Motu",
+      "speakers": 211000,
+      "countries": 1,
+      "countryCodes": [
+        "PG"
+      ],
+      "cldr": [
+        "ho"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 196,
+      "tag": "nv",
+      "name": "Navajo",
+      "speakers": 171000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "nv"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 197,
+      "tag": "mi",
+      "name": "Māori",
+      "speakers": 145000,
+      "countries": 1,
+      "countryCodes": [
+        "NZ"
+      ],
+      "cldr": [
+        "mi"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 198,
+      "tag": "to",
+      "name": "Tongan",
+      "speakers": 100000,
+      "countries": 1,
+      "countryCodes": [
+        "TO"
+      ],
+      "cldr": [
+        "to"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 199,
+      "tag": "crs",
+      "name": "Seychellois Creole",
+      "speakers": 96000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "crs"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 200,
+      "tag": "ty",
+      "name": "Tahitian",
+      "speakers": 94000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ty"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 201,
+      "tag": "gd",
+      "name": "Scottish Gaelic",
+      "speakers": 75000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "gd"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 202,
+      "tag": "fo",
+      "name": "Faroese",
+      "speakers": 73000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "fo"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 203,
+      "tag": "gil",
+      "name": "Gilbertese",
+      "speakers": 70000,
+      "countries": 1,
+      "countryCodes": [
+        "KI"
+      ],
+      "cldr": [
+        "gil"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 204,
+      "tag": "mh",
+      "name": "Marshallese",
+      "speakers": 60000,
+      "countries": 1,
+      "countryCodes": [
+        "MH"
+      ],
+      "cldr": [
+        "mh"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 205,
+      "tag": "kl",
+      "name": "Greenlandic",
+      "speakers": 56000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "kl"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 206,
+      "tag": "se",
+      "name": "Northern Sami",
+      "speakers": 53000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "se"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 207,
+      "tag": "ch",
+      "name": "Chamorro",
+      "speakers": 46000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "ch"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 208,
+      "tag": "rm",
+      "name": "Romansh",
+      "speakers": 44000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "rm"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 209,
+      "tag": "iu",
+      "name": "Inuktitut",
+      "speakers": 43000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "iu"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 210,
+      "tag": "haw",
+      "name": "Hawaiian",
+      "speakers": 30000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "haw"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 211,
+      "tag": "chr",
+      "name": "Cherokee",
+      "speakers": 26000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "chr"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 212,
+      "tag": "sa",
+      "name": "Sanskrit",
+      "speakers": 17000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "sa"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 213,
+      "tag": "pau",
+      "name": "Palauan",
+      "speakers": 16000,
+      "countries": 1,
+      "countryCodes": [
+        "PW"
+      ],
+      "cldr": [
+        "pau"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 214,
+      "tag": "tvl",
+      "name": "Tuvaluan",
+      "speakers": 10000,
+      "countries": 1,
+      "countryCodes": [
+        "TV"
+      ],
+      "cldr": [
+        "tvl"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 215,
+      "tag": "na",
+      "name": "Nauruan",
+      "speakers": 7000,
+      "countries": 1,
+      "countryCodes": [
+        "NR"
+      ],
+      "cldr": [
+        "na"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 216,
+      "tag": "wbp",
+      "name": "Warlpiri",
+      "speakers": 2000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "wbp"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 217,
+      "tag": "la",
+      "name": "Latin",
+      "speakers": 1000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "la"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 218,
+      "tag": "niu",
+      "name": "Niuean",
+      "speakers": 1000,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [
+        "niu"
+      ],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 219,
+      "tag": "acm",
+      "name": "Mesopotamian (Iraqi) Arabic",
+      "variantOf": "ar",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 220,
+      "tag": "afb",
+      "name": "Gulf Arabic",
+      "variantOf": "ar",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 221,
+      "tag": "ain",
+      "name": "Ainu",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 222,
+      "tag": "ayl",
+      "name": "Libyan Arabic",
+      "variantOf": "ar",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 223,
+      "tag": "ber",
+      "name": "Tamazight (Berber languages)",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 224,
+      "tag": "ctg",
+      "name": "Chittagonian",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 225,
+      "tag": "din",
+      "name": "Dinka",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 226,
+      "tag": "emk",
+      "name": "Maninka",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 227,
+      "tag": "hmn",
+      "name": "Hmong",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 228,
+      "tag": "kr",
+      "name": "Kanuri",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 229,
+      "tag": "nah",
+      "name": "Nahuatl",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 230,
+      "tag": "nzs",
+      "name": "New Zealand Sign Language",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 231,
+      "tag": "pjt",
+      "name": "Pitjantjatjara",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 232,
+      "tag": "rar",
+      "name": "Cook Islands Māori",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 233,
+      "tag": "rom",
+      "name": "Romani",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 234,
+      "tag": "rop",
+      "name": "Kriol",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    },
+    {
+      "rank": 235,
+      "tag": "sfs",
+      "name": "South African Sign Language",
+      "speakers": null,
+      "countries": 0,
+      "countryCodes": [],
+      "cldr": [],
+      "translationStatus": "none"
+    }
+  ],
+  "notInRegistry": [
+    {
+      "cldr": "lah",
+      "speakers": 100981000,
+      "countries": 0
+    },
+    {
+      "cldr": "yue_Hans",
+      "speakers": 73634000,
+      "countries": 0
+    },
+    {
+      "cldr": "hsn",
+      "speakers": 41065000,
+      "countries": 0
+    },
+    {
+      "cldr": "gan",
+      "speakers": 24073000,
+      "countries": 0
+    },
+    {
+      "cldr": "bar",
+      "speakers": 22820000,
+      "countries": 0
+    },
+    {
+      "cldr": "az_Arab",
+      "speakers": 22517000,
+      "countries": 0
+    },
+    {
+      "cldr": "mad",
+      "speakers": 17763000,
+      "countries": 0
+    },
+    {
+      "cldr": "rkt",
+      "speakers": 17025000,
+      "countries": 0
+    },
+    {
+      "cldr": "bgc",
+      "speakers": 16910000,
+      "countries": 0
+    },
+    {
+      "cldr": "mwr",
+      "speakers": 16910000,
+      "countries": 0
+    },
+    {
+      "cldr": "tts",
+      "speakers": 16781000,
+      "countries": 0
+    },
+    {
+      "cldr": "fuv",
+      "speakers": 15862000,
+      "countries": 0
+    },
+    {
+      "cldr": "dcc",
+      "speakers": 13950000,
+      "countries": 0
+    },
+    {
+      "cldr": "nan_Hant",
+      "speakers": 13473000,
+      "countries": 0
+    },
+    {
+      "cldr": "nds",
+      "speakers": 12049000,
+      "countries": 0
+    },
+    {
+      "cldr": "umb",
+      "speakers": 10789000,
+      "countries": 0
+    }
+  ]
+}

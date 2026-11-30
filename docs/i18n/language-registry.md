@@ -62,6 +62,49 @@ on the site. To close this TODO:
 4. keep varieties that the dataset counts separately (e.g. `arz`, `apc`) as
    separate entries, and record the dataset's choice in their notes.
 
+### The order in which translations expand
+
+`content/registry/language-priority.json` ranks every registry language by objective figures
+from one cited, dated dataset: **Unicode CLDR**, release 49 (the `cldr-core` package, pinned
+exactly in `package.json`), its supplemental `territoryInfo`, `territoryContainment` (the `UN`
+grouping of the 193 member states), `likelySubtags` and `languageAlias`.
+`node scripts/language-priority.mjs` writes it, and `tests/language-priority.test.ts` fails
+when it is out of date.
+
+- **Speakers:** the sum, over every territory, of its population times the share CLDR gives the
+  language there (first- and second-language users alike), rounded to the nearest thousand.
+- **Countries:** the UN member states where CLDR gives the language official or de facto
+  official status nationally. Regional and minority status does not count.
+- **Order:** speakers, then countries, then tag. Languages CLDR has no figures for (17, mostly
+  macrolanguages such as `ber`, `nah`, `rom`, a few Arabic varieties and the sign languages)
+  come last.
+- **Matching:** a registry tag matches the CLDR languages with the same language and script
+  once both are expanded with CLDR's likely subtags (`zh-Hans` is CLDR's `zh`, `pa-Arab` is
+  `pa_Arab`). A tag CLDR replaces by a language in one country (`prs` → `fa-AF`, `cnr` →
+  `sr-ME`) counts that language in that country only.
+- `notInRegistry` lists the CLDR languages with 10 million speakers or more that no registry
+  entry covers (e.g. `lah`, `hsn`, `gan`), for a maintainer to consider.
+
+This ranking decides two things: which language is added to the site next (the
+highest-ranked one that is not yet a site locale and is not a `variety`; see
+[every-nation.md](every-nation.md#adding-a-language)), and the order of translation jobs
+within each priority. At CLDR 49 the next ten are:
+
+| Rank | Tag | Language | Speakers | Countries |
+|---:|---|---|---:|---:|
+| 6 | `fr` | French | 333.0 million | 33 |
+| 7 | `ur` | Urdu | 313.1 million | 1 |
+| 8 | `bn` | Bengali | 280.0 million | 1 |
+| 9 | `pt` | Portuguese | 249.5 million | 9 |
+| 10 | `ru` | Russian | 208.2 million | 5 |
+| 12 | `id` | Indonesian | 180.6 million | 1 |
+| 13 | `pa-Arab` | Punjabi (Shahmukhi) | 176.7 million | 0 |
+| 14 | `de` | German | 143.0 million | 6 |
+| 15 | `ja` | Japanese | 117.6 million | 1 |
+| 16 | `te` | Telugu | 101.5 million | 0 |
+
+The `top-100-seed` tags above have not been changed to match this ranking yet.
+
 The other inclusion reasons are mechanical:
 
 | `inclusion` value     | Meaning |
