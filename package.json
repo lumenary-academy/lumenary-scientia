@@ -26,9 +26,20 @@
     "test:e2e": "node scripts/e2e.mjs",
     "check:lesson": "node scripts/check-lesson.mjs",
     "sync:graph": "node scripts/sync-graph-lessons.mjs",
-    "docs:curriculum": "node scripts/gen-curriculum-docs.mjs"
+    "docs:curriculum": "node scripts/gen-curriculum-docs.mjs",
+    "mobile:data": "node scripts/mobile-strings.mjs",
+    "mobile:sync": "npm run mobile:data && cap sync",
+    "mobile:icons": "npx -y @capacitor/assets@4.0.0 generate --assetPath mobile/assets --iosProject ios/App --androidProject android"
   },
   "dependencies": {
+    "@capacitor/android": "8.6.2",
+    "@capacitor/app": "8.1.2",
+    "@capacitor/browser": "8.0.5",
+    "@capacitor/core": "8.6.2",
+    "@capacitor/ios": "8.6.2",
+    "@capacitor/network": "8.0.1",
+    "@capacitor/splash-screen": "8.0.2",
+    "@capacitor/status-bar": "8.0.4",
     "@mdx-js/mdx": "3.1.1",
     "gray-matter": "4.0.3",
     "hast-util-to-html": "9.0.5",
@@ -49,6 +60,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
+    "@capacitor/cli": "8.6.2",
     "@tailwindcss/postcss": "4.3.3",
     "@types/node": "22.20.5",
     "@types/react": "19.3.0",
