@@ -26,9 +26,9 @@ describe("the language priority (content/registry/language-priority.json; run no
     expect(priority.languages.map((l: { rank: number }) => l.rank)).toEqual(tags.map((_: string, i: number) => i + 1));
   });
 
-  it("orders by continents, then countries, then speakers", () => {
+  it("orders by speakers, then continents, then countries", () => {
     const rows: { continents: number; countries: number; speakers: number | null }[] = priority.languages;
-    const key = (r: (typeof rows)[number]) => [r.continents, r.countries, r.speakers ?? -1];
+    const key = (r: (typeof rows)[number]) => [r.speakers ?? -1, r.continents, r.countries];
     for (let i = 1; i < rows.length; i++) {
       const [a, b] = [key(rows[i - 1]), key(rows[i])];
       const first = a.findIndex((v, j) => v !== b[j]);

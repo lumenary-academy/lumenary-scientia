@@ -14,10 +14,11 @@
  *   speakers   Σ over CLDR territories of population × the language's populationPercent: CLDR's
  *              estimate of the people in each territory who use the language, first or second
  *              language alike. Rounded to the nearest thousand.
- * Ranked by continents, then countries, then speakers, then tag (Ian, 2026-11-30: "continents
- * first, countries second and population third"). A registry tag matches the CLDR languages with the
- * same language and script once both are expanded with CLDR's likely subtags (`zh-Hans` is CLDR's
- * `zh`; `pa-Arab` is `pa_Arab`, not `pa`). A tag CLDR replaces by a language in one country (its
+ * Ranked by speakers, most first, then continents, then countries, then tag. Ian changed the rule
+ * on 2026-12-01 to "What we build should follow population" (it had been, from 2026-11-30,
+ * "continents first, countries second and population third"). A registry tag matches the CLDR
+ * languages with the same language and script once both are expanded with CLDR's likely subtags
+ * (`zh-Hans` is CLDR's `zh`; `pa-Arab` is `pa_Arab`, not `pa`). A tag CLDR replaces by a language in one country (its
  * languageAlias: `prs` is `fa-AF`, `cnr` is `sr-ME`) counts that language in that country only.
  * Languages CLDR has no figures for come last, by tag.
  *
@@ -145,7 +146,7 @@ export function languagePriority(registry = JSON.parse(fs.readFileSync(path.join
       translationStatus: l.translationStatus,
     };
   });
-  rows.sort((a, b) => b.continents - a.continents || b.countries - a.countries || (b.speakers ?? -1) - (a.speakers ?? -1) || a.tag.localeCompare(b.tag));
+  rows.sort((a, b) => (b.speakers ?? -1) - (a.speakers ?? -1) || b.continents - a.continents || b.countries - a.countries || a.tag.localeCompare(b.tag));
   const covered = new Set(rows.flatMap((r) => r.cldr.filter((c) => !c.includes("@"))));
   const notInRegistry = [...figures]
     .filter(([code, f]) => !covered.has(code) && f.speakers >= 10e6)
@@ -160,7 +161,7 @@ export function languagePriority(registry = JSON.parse(fs.readFileSync(path.join
       url: `https://cldr.unicode.org/downloads/cldr-${data.version}`,
     },
     method:
-      "countries: UN member states where CLDR gives the language official or de facto official status; continents: of those countries, among Africa, Asia, Europe, Oceania, North America and South America (CLDR's UN M49 containment); speakers: Σ over CLDR territories of population × the language's populationPercent (first and second language), rounded to the nearest thousand; a tag CLDR aliases to a language in one country (prs = fa-AF, cnr = sr-ME) counts only there; order: continents, then countries, then speakers, then tag. Written by scripts/language-priority.mjs.",
+      "countries: UN member states where CLDR gives the language official or de facto official status; continents: of those countries, among Africa, Asia, Europe, Oceania, North America and South America (CLDR's UN M49 containment); speakers: Σ over CLDR territories of population × the language's populationPercent (first and second language), rounded to the nearest thousand; a tag CLDR aliases to a language in one country (prs = fa-AF, cnr = sr-ME) counts only there; order: speakers (most first), then continents, then countries, then tag. Written by scripts/language-priority.mjs.",
     languages: rows.map((r, i) => ({ rank: i + 1, ...r })),
     notInRegistry,
   };

@@ -78,10 +78,11 @@ grouping of the 193 member states, and the UN M49 continents), `likelySubtags` a
   official status nationally. Regional and minority status does not count.
 - **Speakers:** the sum, over every territory, of its population times the share CLDR gives the
   language there (first- and second-language users alike), rounded to the nearest thousand.
-- **Order:** continents, then countries, then speakers, then tag (the owner's choice,
-  2026-11-30). A language official in no UN member state comes after every one that is, by
-  speakers; the 17 that CLDR has no figures for (mostly macrolanguages such as `ber`, `nah`,
-  `rom`, a few Arabic varieties and the sign languages) come last.
+- **Order:** speakers, most first, then continents, then countries, then tag. The owner set
+  this on 2026-12-01: "What we build should follow population" (from 2026-11-30 the order had
+  been continents, then countries, then speakers). The 17 languages that CLDR has no figures for
+  (mostly macrolanguages such as `ber`, `nah`, `rom`, a few Arabic varieties and the sign
+  languages) come last.
 - **Matching:** a registry tag matches the CLDR languages with the same language and script
   once both are expanded with CLDR's likely subtags (`zh-Hans` is CLDR's `zh`, `pa-Arab` is
   `pa_Arab`). A tag CLDR replaces by a language in one country (`prs` → `fa-AF`, `cnr` →
@@ -94,18 +95,18 @@ highest-ranked one that is not yet a site locale and is not a `variety`; see
 [every-nation.md](every-nation.md#adding-a-language)), and the order of translation jobs
 within each priority. At CLDR 49 the next ten are:
 
-| Rank | Tag | Language | Continents | Countries | Speakers |
-|---:|---|---|---|---:|---:|
-| 2 | `fr` | French | 4 (Africa, Europe, Oceania, North America) | 33 | 333.0 million |
-| 4 | `pt` | Portuguese | 4 (Africa, Asia, Europe, South America) | 9 | 249.5 million |
-| 6 | `ru` | Russian | 2 (Asia, Europe) | 5 | 208.2 million |
-| 7 | `nl` | Dutch | 2 (Europe, South America) | 3 | 32.9 million |
-| 8 | `el` | Greek | 2 (Asia, Europe) | 2 | 12.2 million |
-| 9 | `de` | German | 1 (Europe) | 6 | 143.0 million |
-| 11 | `it` | Italian | 1 (Europe) | 3 | 70.5 million |
-| 12 | `ms` | Malay | 1 (Asia) | 3 | 37.1 million |
-| 13 | `qu` | Quechua | 1 (South America) | 3 | 11.9 million |
-| 14 | `sr-Latn` | Serbian (Latin) | 1 (Europe) | 3 | 7.7 million |
+| Rank | Tag | Language | Speakers | Continents | Countries |
+|---:|---|---|---:|---|---:|
+| 6 | `fr` | French | 333.0 million | 4 (Africa, Europe, Oceania, North America) | 33 |
+| 7 | `ur` | Urdu | 313.1 million | 1 (Asia) | 1 |
+| 8 | `bn` | Bengali | 280.0 million | 1 (Asia) | 1 |
+| 9 | `pt` | Portuguese | 249.5 million | 4 (Africa, Asia, Europe, South America) | 9 |
+| 10 | `ru` | Russian | 208.2 million | 2 (Asia, Europe) | 5 |
+| 12 | `id` | Indonesian | 180.6 million | 1 (Asia) | 1 |
+| 13 | `pa-Arab` | Punjabi (Shahmukhi) | 176.7 million | 0 | 0 |
+| 14 | `de` | German | 143.0 million | 1 (Europe) | 6 |
+| 15 | `ja` | Japanese | 117.6 million | 1 (Asia) | 1 |
+| 16 | `te` | Telugu | 101.5 million | 0 | 0 |
 
 The `top-100-seed` tags above have not been changed to match this ranking yet.
 
