@@ -3,7 +3,7 @@ import { ArrowRight, ArrowUpRight, Atom, BarChart3, Bot, Braces, Cog, Cpu, Flask
 import type { LucideIcon } from "lucide-react";
 import { getT, resolveLocale } from "@/i18n/server";
 import { href } from "@/lib/href";
-import { academyPage, linguaHome, OWNER_PROJECTS, PREP_URL, TUTORING_URL } from "@/lib/sites";
+import { academyPage, linguaHome, OWNER_PROJECTS, TUTORING_URL } from "@/lib/sites";
 import { sampleLesson, scientiaSubjects } from "@/lib/subjects";
 import { VerificationBadge } from "@/components/ui/Badges";
 
@@ -148,7 +148,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             {withLinks(t("scientia.academy"), {
               academy: { href: academyPage(locale), label: t("nav.academy") },
               lingua: { href: linguaHome(locale), label: t("nav.lingua") },
-              prep: { href: PREP_URL, label: t("nav.prep") },
             })}
           </p>
         </div>
@@ -177,7 +176,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             {t("scientia.sameOwner.title")}
           </h2>
           <p className="mt-3 max-w-3xl leading-relaxed text-ink-2">{t("scientia.sameOwner.disclosure")}</p>
-          <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+          <ul className="mt-6 grid gap-4 sm:grid-cols-2">
             {OWNER_PROJECTS.map((p) => (
               <li key={p.key} className="card p-5">
                 <a href={p.url} lang="en" className="link inline-flex items-center gap-1 font-semibold">

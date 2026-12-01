@@ -37,7 +37,6 @@
     "academy": "Lumenary Academy",
     "scientia": "Lumenary Scientia",
     "lingua": "Lumenary Lingua",
-    "prep": "Lumenary Prep",
     "source": "Msimbo chanzo",
     "otherProjects": "Miradi yetu mingine",
     "short": {
@@ -62,8 +61,7 @@
       "materials": "Nyenzo",
       "statistics": "Takwimu",
       "scientia": "Scientia",
-      "lingua": "Lingua",
-      "prep": "Prep"
+      "lingua": "Lingua"
     }
   },
   "theme": {
@@ -207,7 +205,7 @@
     "free": "Ni bure na ya chanzo huria, sasa na daima: hakuna akaunti, hakuna matangazo ya wahusika wengine na hakuna viwango vya kulipia. Msimbo una leseni ya Apache-2.0, na masomo, mazoezi na michoro yana leseni ya CC BY-SA 4.0.",
     "honesty": "Kila somo liliandikwa kwa msaada wa AI, na hakuna hata moja lililopitiwa bado na mtaalamu wa binadamu. Uthibitisho wa Lean hukaguliwa na Lean, na msimbo wa masomo huendeshwa na ukaguzi wa kiotomatiki; mengine yote yanasubiri mapitio ya binadamu.",
     "about": "Kuhusu Lumenary Scientia",
-    "academy": "Lumenary Scientia ni mojawapo ya vitengo vitatu vya {academy}, pamoja na {lingua} kwa lugha na {prep} kwa maandalizi ya mitihani.",
+    "academy": "Lumenary Scientia ni mojawapo ya vitengo vya {academy}, pamoja na {lingua} kwa lugha.",
     "tutors": {
       "title": "Walimu binafsi na madarasa",
       "text": "Kila somo hapa ni bure na limekamilika lenyewe. Ukitaka mtu akufundishe, walimu binafsi wanaojitegemea na mashirika hutoa masomo na madarasa kupitia Gideon Tasks, soko tofauti la mtandaoni.",
@@ -217,7 +215,6 @@
     "sameOwner": {
       "title": "Kutoka kwa mmiliki yuleyule",
       "disclosure": "Mmiliki wa Lumenary Academy pia anaendesha biashara hizi, na baadhi yake hutoza pesa. Zimeorodheshwa hapa kwa sababu ni zetu, si kwa sababu mtu yeyote ameamua kuwa ndizo bora zaidi katika aina yake.",
-      "prep": "Maandalizi ya mitihani kutoka Lumenary Academy. Ni ya kulipia: $50 kwa kila kozi, malipo mara moja kwa ufikiaji wa maisha yote.",
       "games": "Michezo unayocheza kwenye kivinjari chako. Ni bure, na huhitaji akaunti ili kucheza.",
       "tax": "Programu ya gharama nafuu ya kuwasilisha marejesho ya kodi kwa IRS mtandaoni. Ni ya kulipia."
     }
