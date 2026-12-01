@@ -9,5 +9,5 @@
 /** The day this version of the policy takes effect. Set it to the merge date when merging. */
 export const PRIVACY_EFFECTIVE = "1 December 2026";
 
-/** Where to write about privacy: Lumenary Academy's address, the one Lumenary Prep gives. */
+/** Where to write about privacy: Lumenary Academy's address. */
 export const PRIVACY_CONTACT = "ian@lumenary.academy";
