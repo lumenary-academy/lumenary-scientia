@@ -38,7 +38,6 @@
     "academy": "Lumenary Academy",
     "scientia": "Lumenary Scientia",
     "lingua": "Lumenary Lingua",
-    "prep": "Lumenary Prep",
     "source": "源代码",
     "otherProjects": "我们的其他项目",
     "short": {
@@ -63,8 +62,7 @@
       "materials": "材料",
       "statistics": "统计",
       "scientia": "Scientia",
-      "lingua": "Lingua",
-      "prep": "Prep"
+      "lingua": "Lingua"
     }
   },
   "theme": {
@@ -208,7 +206,7 @@
     "free": "它免费且开源，现在如此，永远如此：无需账户，没有第三方广告，没有付费等级。代码采用 Apache-2.0 许可，课程、练习和图示采用 CC BY-SA 4.0 许可。",
     "honesty": "每节课都在 AI 协助下起草，目前还没有任何一节经过人类专家审阅。Lean 证明由 Lean 检查，课程中的代码由自动化检查运行；其余一切均等待人工审阅。",
     "about": "关于 Lumenary Scientia",
-    "academy": "Lumenary Scientia 是 {academy} 的三个分部之一，另外两个是教授语言的 {lingua} 和提供备考服务的 {prep}。",
+    "academy": "Lumenary Scientia 是 {academy} 的分部之一，教授语言的 {lingua} 也是其分部。",
     "tutors": {
       "title": "家教与课程班",
       "text": "这里的每一课都是免费的，本身就很完整。如果你希望有人亲自教你，独立家教和机构会通过 Gideon Tasks 提供辅导和课程班；Gideon Tasks 是一个独立的交易平台。",
@@ -218,7 +216,6 @@
     "sameOwner": {
       "title": "同一所有者的其他项目",
       "disclosure": "Lumenary Academy 的所有者还经营着这些业务，其中一些收费。把它们列在这里，是因为它们是我们自己的，而不是因为有人评定它们是同类中最好的。",
-      "prep": "Lumenary Academy 的备考课程。收费：每门课程 $50，一次付款，终身访问。",
       "games": "在浏览器里玩的游戏。免费，无需账户即可游玩。",
       "tax": "低成本的软件，用于通过网络向美国国税局（IRS）提交纳税申报表。收费。"
     }

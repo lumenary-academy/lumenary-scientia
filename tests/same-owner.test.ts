@@ -4,7 +4,9 @@
  * "Tutors & classes". One plain section of the front page, right after "Tutors & classes", in every
  * locale, says bluntly that Lumenary Academy's owner runs them, that some charge money, and that they
  * are listed because they are his; each has one honest line and one link. The footer's project column
- * links the section once on every page. No lesson, exercise or course page links or names them.
+ * links the section once on every page. No lesson, exercise or course page links or names them. Since
+ * 1 December 2026 the paid Lumenary Prep is not among them: Scientia is free and does not advertise it
+ * (tests/no-prep.test.ts).
  */
 import { describe, expect, it, vi } from "vitest";
 import fs from "node:fs";
@@ -12,7 +14,7 @@ import path from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
 import { LOCALES } from "@/i18n/config";
 import { getMessages, makeT } from "@/i18n/dictionary";
-import { OWNER_PROJECTS, PREP_URL, TUTORING_URL } from "@/lib/sites";
+import { OWNER_PROJECTS, TUTORING_URL } from "@/lib/sites";
 import { DIVISIONS_NAV, MATH_MORE, MATH_NAV, MATH_PROJECT_PAGES, navHref, OTHER_PROJECTS, PROJECT_PAGES, SCIENTIA_MORE, SCIENTIA_NAV } from "@/lib/site-nav";
 import HomePage from "@/app/[locale]/page";
 import { SiteFooter } from "@/components/site/SiteFooter";
@@ -40,15 +42,14 @@ describe.each(LOCALES)("the same-owner section in %s", (locale) => {
     }
     // The section never repeats Gideon Tasks, which Tutors & classes covers.
     expect(section).not.toContain(TUTORING_URL);
-    // Peace Cat Games and Gideon Tax are linked nowhere else on the page (Lumenary Prep, a division, is also in the line about the academy).
-    for (const p of OWNER_PROJECTS.filter((p) => p.url !== PREP_URL)) expect(count(html, p.url), p.url).toBe(1);
+    // Peace Cat Games and Gideon Tax are linked nowhere else on the page.
+    for (const p of OWNER_PROJECTS) expect(count(html, p.url), p.url).toBe(1);
   });
 
-  it("keeps the brands untranslated, says Lumenary Prep's price, and names no other", async () => {
+  it("lists Peace Cat Games and Gideon Tax only, keeps the brands untranslated, and names no price", async () => {
     const t = makeT(await getMessages(locale));
+    expect(OWNER_PROJECTS.map((p) => p.name)).toEqual(["Peace Cat Games", "Gideon Tax"]);
     expect(t("scientia.sameOwner.disclosure")).toContain("Lumenary Academy");
-    expect(t("scientia.sameOwner.prep")).toContain("Lumenary Academy");
-    expect(t("scientia.sameOwner.prep")).toContain("$50");
     for (const key of ["title", "disclosure", "games", "tax"]) expect(t(`scientia.sameOwner.${key}`), key).not.toMatch(/[$€£₹¥]|\d/);
     for (const key of KEYS) expect(t(`scientia.sameOwner.${key}`), key).not.toMatch(/The Lumenary/);
     expect(t("nav.otherProjects")).toBeTruthy();
@@ -70,7 +71,7 @@ describe("the footer", () => {
     // next/link drops the trailing slash outside the build, which exports with trailingSlash: true.
     expect(html.match(/href="\/es\/?#same-owner"/g)).toHaveLength(1);
     expect(html).toContain(t("nav.otherProjects"));
-    for (const p of OWNER_PROJECTS.filter((p) => p.url !== PREP_URL)) expect(html).not.toContain(p.url);
+    for (const p of OWNER_PROJECTS) expect(html).not.toContain(p.url);
   });
 });
 
@@ -85,13 +86,13 @@ describe("lessons", () => {
   });
 
   it("no lesson, exercise or course links or names any of the owner's projects", () => {
-    // Everything in content/ but the site's own pages (about, contribute), which say what Lumenary Prep is as a division.
+    // Everything in content/ but the site's own pages (about, contribute, …), which tests/no-prep.test.ts checks for Prep.
     const lessons = walk("content").filter((f) => !f.startsWith(path.join("content", "pages") + path.sep));
     expect(lessons.length).toBeGreaterThan(400);
     const promo = /prep\.lumenary\.academy|peacecatgames|gideontax\.com|gideontasks|Lumenary Prep|Peace Cat Games|Gideon Tax\b|Gideon Tasks/;
     expect(lessons.filter((f) => promo.test(read(f)))).toEqual([]);
     // Nor do the components that render lessons, exercises and courses.
     const components = ["lesson", "exercises", "course"].flatMap((d) => walk(path.join("src", "components", d)));
-    expect(components.filter((f) => /PREP_URL|TUTORING_URL|OWNER_PROJECTS|OTHER_PROJECTS|same-owner/.test(read(f)))).toEqual([]);
+    expect(components.filter((f) => /TUTORING_URL|OWNER_PROJECTS|OTHER_PROJECTS|same-owner/.test(read(f)))).toEqual([]);
   });
 });
