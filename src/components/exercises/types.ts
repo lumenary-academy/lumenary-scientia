@@ -12,6 +12,8 @@ interface Base {
   promptHtml: string;
   hintsHtml: string[];
   solutionHtml: string;
+  /** The progress key of the lesson the exercise belongs to (a Lumenary Math slug, or "<course path>/<slug>"), so a right answer is credited to it. */
+  place?: string;
 }
 export type RenderedExercise =
   | (Base & { type: "choice"; multiple: boolean; options: { id: string; labelHtml: string; correct: boolean; feedbackHtml: string }[] })

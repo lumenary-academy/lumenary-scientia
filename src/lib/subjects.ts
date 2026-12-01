@@ -57,6 +57,14 @@ export function scientiaSubjects(): { open: OpenSubject[]; pending: string[] } {
   return { open, pending };
 }
 
+/**
+ * The subject a course belongs to, by its site path ("cs/languages/rust" → "programmingLanguages",
+ * "cs/electives/data-science" → "computerScience"): the subject with the longest matching path.
+ */
+export function subjectOf(coursePath: string): string | undefined {
+  return SUBJECTS.filter((s) => s.path && (coursePath === s.path || coursePath.startsWith(`${s.path}/`))).sort((a, b) => b.path!.length - a.path!.length)[0]?.key;
+}
+
 /** A sample lesson, titled in the language of the page its link opens. */
 export interface SampleLesson {
   path: string;

@@ -14,7 +14,8 @@ import { extractToc, renderMdx } from "@/lib/mdx";
 import { widgetMessageNamespaces } from "@/lib/widget-messages";
 import { makeMdxComponents } from "@/components/lesson/mdx-components";
 import { guideKey } from "@/components/lesson/blocks";
-import { Toc } from "@/components/lesson/LessonChrome";
+import { RecordVisit, Toc } from "@/components/lesson/LessonChrome";
+import { lessonKey } from "@/lib/progress-keys";
 import { VerificationBadge } from "@/components/ui/Badges";
 import { NarratorAvatar } from "@/components/brand/Narrators";
 import { CatToggle } from "@/components/site/CatToggle";
@@ -163,7 +164,9 @@ export async function CourseLessonPage({ c, slug, locale }: { c: LoadedCourse; s
   const t = await getT(locale);
   const lesson = getCourseLesson(c, slug, locale);
   const fm = lesson.frontmatter;
-  const exercises = renderExerciseList(getCourseExercises(c, slug, locale), slug, fm.title);
+  // The lesson's progress key: its visit and every exercise solved in it are recorded under it.
+  const key = lessonKey(c.path, slug);
+  const exercises = renderExerciseList(getCourseExercises(c, slug, locale), slug, fm.title, key);
   /** The page's language: a translation's, or the course's own (an untranslated lesson is only generated in the course's language). */
   const lang = lesson.locale;
   const components = {
@@ -326,6 +329,7 @@ export async function CourseLessonPage({ c, slug, locale }: { c: LoadedCourse; s
           </aside>
 
           <article className="min-w-0">
+            <RecordVisit kind="lesson" slug={key} />
             {content}
             {fm.references.length > 0 && (
               <section className="border-t border-line py-10" aria-labelledby="lesson-references">

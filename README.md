@@ -115,6 +115,7 @@ The next step, not attempted yet, is lessons that work with no connection:
 - [Architecture](docs/architecture.md) · [Design system](docs/design-system.md) · [Testing strategy](docs/testing.md) · [Courses (CS, EE, Robotics)](docs/courses.md)
 - [Language registry](docs/i18n/language-registry.md) · [Translation workflow](docs/i18n/translation-workflow.md) · [Geography](docs/geography.md)
 - [Licensing](docs/licensing.md) · [Roadmap](docs/roadmap.md) · [Contributing](CONTRIBUTING.md)
+- [Achievements](docs/achievements.md): small milestones from the learner's optional, private progress; learning only, nothing commercial
 - Lumenary Math's own documentation is listed in [its README](content/math/README.md#documentation).
 
 ## Licences
