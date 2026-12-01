@@ -9,8 +9,11 @@ export function renderExercises(slug: string, locale: Locale): RenderedExercise[
   return renderExerciseList(getExercises(slug, locale).exercises, slug, getLesson(slug, locale).frontmatter.title);
 }
 
-/** Exercises with their markdown and maths rendered to HTML, for the client components. */
-export function renderExerciseList(exercises: Exercise[], slug: string, lessonTitle: string): RenderedExercise[] {
+/**
+ * Exercises with their markdown and maths rendered to HTML, for the client components. `place` is the
+ * lesson's progress key: a Lumenary Math lesson's slug (the default), or "<course path>/<slug>".
+ */
+export function renderExerciseList(exercises: Exercise[], slug: string, lessonTitle: string, place: string = slug): RenderedExercise[] {
   return exercises.map((ex) => {
     const base = {
       id: ex.id,
@@ -21,6 +24,7 @@ export function renderExerciseList(exercises: Exercise[], slug: string, lessonTi
       promptHtml: mdToHtml(ex.prompt),
       hintsHtml: ex.hints.map(mdInline),
       solutionHtml: mdToHtml(ex.solution),
+      place,
     };
     switch (ex.type) {
       case "choice":

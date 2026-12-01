@@ -10,6 +10,8 @@ import { COLLECTIONS, getCourses } from "@/lib/courses";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { initScript } from "@/components/site/init-scripts";
 import { SITE_URL } from "@/lib/sites";
+import { href } from "@/lib/href";
+import { AchievementNotice } from "@/components/site/Achievements";
 
 const inter = Inter({ subsets: ["latin", "latin-ext"], variable: "--font-inter", display: "swap" });
 // One serif family for headings and reading text; its optical-size axis gives large headings the display cut.
@@ -51,7 +53,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         <script dangerouslySetInnerHTML={{ __html: initScript }} />
       </head>
       <body className="min-h-screen">
-        <I18nProvider locale={locale} messages={pickMessages(messages, CORE_NAMESPACES)}>
+        <I18nProvider locale={locale} messages={pickMessages(messages, [...CORE_NAMESPACES, "achievements.notice", "achievements.titles"])}>
           <a href="#main" className="sr-only z-50 rounded-full bg-ink px-4 py-2 text-paper focus:not-sr-only focus:fixed focus:start-4 focus:top-3">
             {t("nav.skip")}
           </a>
@@ -60,6 +62,8 @@ export default async function LocaleLayout({ children, params }: { children: Rea
             {children}
           </main>
           <SiteFooter locale={locale} t={t} />
+          {/* Unlocked achievements, announced politely; only while the learner has switched progress on. */}
+          <AchievementNotice href={href(locale, "progress")} />
         </I18nProvider>
       </body>
     </html>

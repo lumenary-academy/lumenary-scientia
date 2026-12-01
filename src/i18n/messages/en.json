@@ -2872,5 +2872,73 @@
     "logic": "Logic",
     "computation": "Computation",
     "physics": "Physics"
+  },
+  "achievements": {
+    "title": "Achievements",
+    "lead": "Small milestones along the way, counted from your progress on this device. There is no hurry and no deadline: they wait for you.",
+    "off": "Achievements are part of progress tracking. Switch it on above if you would like to collect them; the lessons work just as well without them.",
+    "count": "{unlocked} of {total} unlocked",
+    "unlocked": "Unlocked",
+    "unlockedOn": "Unlocked on {date}",
+    "locked": "Not yet",
+    "progress": "{have} of {need}",
+    "notice": {
+      "one": "Achievement unlocked",
+      "many": "{n} achievements unlocked",
+      "more": "and {n} more",
+      "see": "See your achievements",
+      "dismiss": "Dismiss"
+    },
+    "groups": {
+      "lessons": "Lessons",
+      "exercises": "Exercises",
+      "levels": "Levels and courses",
+      "subjects": "Subjects",
+      "trails": "Wonder Trails"
+    },
+    "titles": {
+      "first-lesson": "First lesson",
+      "lessons-10": "Ten lessons",
+      "lessons-50": "Fifty lessons",
+      "lessons-100": "A hundred lessons",
+      "first-exercise": "First solution",
+      "exercises-10": "Ten solutions",
+      "exercises-50": "Fifty solutions",
+      "exercises-100": "A hundred solutions",
+      "exercises-500": "Five hundred solutions",
+      "lesson-complete": "A whole lesson",
+      "level-explored": "A whole level, explored",
+      "level-complete": "A whole level, solved",
+      "course-explored": "A whole course, explored",
+      "math-all-levels": "From counting to research",
+      "subjects-3": "Three subjects",
+      "subjects-all": "All the sciences",
+      "languages-3": "Three programming languages",
+      "first-trail": "First Wonder Trail",
+      "trails-5": "Five Wonder Trails",
+      "trails-all": "Every Wonder Trail"
+    },
+    "descriptions": {
+      "first-lesson": "Open your first lesson, in any subject.",
+      "lessons-10": "Open ten lessons.",
+      "lessons-50": "Open fifty lessons.",
+      "lessons-100": "Open a hundred lessons.",
+      "first-exercise": "Solve your first exercise.",
+      "exercises-10": "Solve ten exercises.",
+      "exercises-50": "Solve fifty exercises.",
+      "exercises-100": "Solve a hundred exercises.",
+      "exercises-500": "Solve five hundred exercises.",
+      "lesson-complete": "Solve every exercise in one lesson.",
+      "level-explored": "Open every lesson in one level of a subject.",
+      "level-complete": "Solve every exercise in one level of a subject.",
+      "course-explored": "Open every lesson of one course: a subject, a programming language or an elective.",
+      "math-all-levels": "Open a Lumenary Math lesson at every level, from kindergarten to research.",
+      "subjects-3": "Open lessons in three different subjects.",
+      "subjects-all": "Open a lesson in every subject on Lumenary Scientia.",
+      "languages-3": "Open lessons in three programming-language courses.",
+      "first-trail": "Explore a Wonder Trail, one of Lumenary Math's side paths for the curious.",
+      "trails-5": "Explore five Wonder Trails.",
+      "trails-all": "Explore every Wonder Trail."
+    }
   }
 }

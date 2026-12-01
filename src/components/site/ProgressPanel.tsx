@@ -5,13 +5,23 @@ import Link from "next/link";
 import { useRef } from "react";
 import { useI18n } from "@/i18n/client";
 import { href } from "@/lib/href";
+import { factsOf, type AchievementCatalogue } from "@/lib/achievements-engine";
 import { clearAll, replaceAll, setEnabled, useProgress, type ProgressStore } from "@/lib/progress";
+import { AchievementList } from "./Achievements";
 
-export function ProgressPanel({ lessons, trails, exerciseCount }: { lessons: { slug: string; title: string }[]; trails: { slug: string; title: string }[]; exerciseCount: number }) {
+/**
+ * The progress page: the switch (off by default), what is saved across every subject, Lumenary Math's
+ * lessons and Wonder Trails, downloading, importing and deleting it, and the achievements.
+ */
+export function ProgressPanel({ lessons, trails, catalogue }: { lessons: { slug: string; title: string }[]; trails: { slug: string; title: string }[]; catalogue: AchievementCatalogue }) {
   const { t, locale, n } = useI18n();
   const { enabled, store } = useProgress();
   const file = useRef<HTMLInputElement>(null);
-  const solved = Object.values(store.exercises).filter((e) => e.solved).length;
+  const facts = factsOf(store, catalogue);
+  // Every subject's lessons and exercises (Lumenary Math and the courses); every solved exercise counts, wherever it was solved.
+  const lessonTotal = facts.courses.reduce((sum, c) => sum + c.lessons.need, 0);
+  const lessonsVisited = facts.courses.reduce((sum, c) => sum + c.lessons.have, 0);
+  const exerciseTotal = facts.courses.reduce((sum, c) => sum + c.exercises.need, 0);
 
   const download = () => {
     const blob = new Blob([JSON.stringify(store, null, 2)], { type: "application/json" });
@@ -34,22 +44,25 @@ export function ProgressPanel({ lessons, trails, exerciseCount }: { lessons: { s
       </div>
 
       {enabled && (
+        <dl className="grid gap-4 sm:grid-cols-3">
+          {[
+            [t("progress.lessonsVisited"), `${n(lessonsVisited)} / ${n(lessonTotal)}`],
+            [t("progress.exercisesSolved"), `${n(Math.min(facts.exercises, exerciseTotal))} / ${n(exerciseTotal)}`],
+            [t("progress.trailsExplored"), `${n(facts.catalogueTrails.have)} / ${n(trails.length)}`],
+          ].map(([label, value]) => (
+            <div key={label} className="card p-5">
+              <dt className="text-sm text-muted">{label}</dt>
+              <dd className="mt-1 font-display text-3xl font-semibold text-ink">{value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+      <AchievementList catalogue={catalogue} />
+      {enabled && (
         <>
-          <dl className="grid gap-4 sm:grid-cols-3">
-            {[
-              [t("progress.lessonsVisited"), `${n(Object.keys(store.lessons).length)} / ${n(lessons.length)}`],
-              [t("progress.exercisesSolved"), `${n(solved)} / ${n(exerciseCount)}`],
-              [t("progress.trailsExplored"), `${n(Object.keys(store.trails).length)} / ${n(trails.length)}`],
-            ].map(([label, value]) => (
-              <div key={label} className="card p-5">
-                <dt className="text-sm text-muted">{label}</dt>
-                <dd className="mt-1 font-display text-3xl font-semibold text-ink">{value}</dd>
-              </div>
-            ))}
-          </dl>
           <div className="grid gap-4 md:grid-cols-2">
             <div className="card p-5">
-              <p className="eyebrow">{t("progress.lessonsVisited")}</p>
+              <p className="eyebrow">{t("nav.math")}</p>
               <ul className="mt-3 space-y-1.5 text-sm">
                 {lessons.map((l) => (
                   <li key={l.slug} className="flex items-center justify-between">
