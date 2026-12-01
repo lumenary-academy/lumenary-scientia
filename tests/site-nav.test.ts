@@ -9,7 +9,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { DIVISIONS_NAV, MATH_MORE, MATH_NAV, MATH_PROJECT_PAGES, MATH_TOOLS, navHref, PROJECT_PAGES, SCIENTIA_MORE, SCIENTIA_NAV, siteSection } from "@/lib/site-nav";
 import { scientiaSubjects } from "@/lib/subjects";
-import { ACADEMY_URL, LINGUA_URL, PREP_URL, SOURCE_URL } from "@/lib/sites";
+import { ACADEMY_URL, LINGUA_URL, SOURCE_URL } from "@/lib/sites";
 import { json, ROOT } from "./helpers";
 
 type Tree = { [k: string]: string | Tree };
@@ -40,12 +40,12 @@ describe("navigation lists", () => {
     for (const item of MATH_TOOLS) expect(mathOnly(item.path), item.path).toBe(true);
   });
 
-  it("links Lumenary Academy, Lingua, Prep and the source code on their own sites", () => {
+  it("links Lumenary Academy, Lingua and the source code on their own sites, and not the paid Lumenary Prep", () => {
     const find = (key: string) => [...DIVISIONS_NAV, ...PROJECT_PAGES].find((i) => i.key === key)!;
-    expect(DIVISIONS_NAV.map((i) => i.key)).toEqual(["academy", "lingua", "prep"]);
+    expect(DIVISIONS_NAV.map((i) => i.key)).toEqual(["academy", "lingua"]);
     expect(navHref(find("academy"), "es")).toBe(`${ACADEMY_URL}/es/`);
     expect(navHref(find("lingua"), "es")).toBe(`${LINGUA_URL}/es/`);
-    expect(navHref(find("prep"), "es")).toBe(PREP_URL);
+    for (const item of ALL) expect(navHref(item, "es"), item.key).not.toMatch(/prep\.lumenary\.academy/);
     expect(navHref(find("source"), "es")).toBe(SOURCE_URL);
     expect(ACADEMY_URL).toBe("https://lumenary.academy");
     expect(SOURCE_URL).toBe("https://github.com/lumenary-academy/lumenary-scientia");

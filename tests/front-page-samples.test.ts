@@ -56,7 +56,9 @@ describe("the front page's strings", () => {
       const m = json<{ divisions: Record<string, string>; scientia: Record<string, string> }>(`src/i18n/messages/${locale}.json`);
       expect(typeof m.divisions.tryLesson, `${locale}: divisions.tryLesson`).toBe("string");
       for (const key of ["eyebrow", "lead", "free", "honesty", "about"]) expect(typeof m.scientia[key], `${locale}: scientia.${key}`).toBe("string");
-      for (const name of ["academy", "lingua", "prep"]) expect(m.scientia.academy, `${locale}: scientia.academy`).toContain(`{${name}}`);
+      for (const name of ["academy", "lingua"]) expect(m.scientia.academy, `${locale}: scientia.academy`).toContain(`{${name}}`);
+      // Not the paid Lumenary Prep (the owner's rule of 1 December 2026; tests/no-prep.test.ts).
+      expect(m.scientia.academy, `${locale}: scientia.academy`).not.toContain("{prep}");
     }
   });
 });

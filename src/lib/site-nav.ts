@@ -1,5 +1,5 @@
 import { href } from "./href";
-import { academyPage, linguaHome, PREP_URL, SOURCE_URL } from "./sites";
+import { academyPage, linguaHome, SOURCE_URL } from "./sites";
 
 /**
  * The site header's and footer's navigation. They were first designed for Lumenary Math alone; now
@@ -21,10 +21,9 @@ export interface NavItem {
   path: string;
   /**
    * A link off this site, instead of to `path` here: a page of Lumenary Academy's site (`path` is
-   * its path there, "" for its front page), Lumenary Lingua's or Lumenary Prep's front page, or
-   * this site's source code.
+   * its path there, "" for its front page), Lumenary Lingua's front page, or this site's source code.
    */
-  site?: "academy" | "lingua" | "prep" | "source";
+  site?: "academy" | "lingua" | "source";
   /** A course's page: listed only once the course is published. */
   course?: true;
 }
@@ -74,11 +73,13 @@ export const SCIENTIA_MORE: NavItem[] = [
   { key: "contribute", path: "contribute" },
 ];
 
-/** Lumenary Academy and its two other divisions, which have their own sites. */
+/**
+ * Lumenary Academy and its free language division, which have their own sites. Not the paid Lumenary
+ * Prep: Scientia is free and does not advertise it (the owner's rule of 1 December 2026).
+ */
 export const DIVISIONS_NAV: NavItem[] = [
   { key: "academy", path: "", site: "academy" },
   { key: "lingua", path: "", site: "lingua" },
-  { key: "prep", path: "", site: "prep" },
 ];
 /**
  * The front page's "From the same owner" section (the projects are listed in src/lib/sites.ts), which the
@@ -122,8 +123,6 @@ export function navHref(item: NavItem, locale: string): string {
       return academyPage(locale, item.path);
     case "lingua":
       return linguaHome(locale);
-    case "prep":
-      return PREP_URL;
     case "source":
       return SOURCE_URL;
     default:
