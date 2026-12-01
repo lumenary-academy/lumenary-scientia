@@ -85,16 +85,17 @@ export const DIVISIONS_NAV: NavItem[] = [
  * footer's project column links once on every page, and nothing else does.
  */
 export const OTHER_PROJECTS: NavItem = { key: "otherProjects", path: "#same-owner" };
-/** This site's own pages, which belong to no one subject, its source code, and the owner's other projects. */
+/** This site's own pages, which belong to no one subject (the privacy page among them), its source code, and the owner's other projects. */
 export const PROJECT_PAGES: NavItem[] = [
   { key: "about", path: "about" },
   { key: "contribute", path: "contribute" },
   { key: "languages", path: "languages" },
   { key: "verification", path: "verification" },
+  { key: "privacy", path: "privacy" },
   { key: "source", path: "", site: "source" },
   OTHER_PROJECTS,
 ];
-/** The footer's project column on Lumenary Math's pages, with Math's educator resources and progress page, and the owner's other projects. */
+/** The footer's project column on Lumenary Math's pages, with Math's educator resources and progress page, the privacy page, and the owner's other projects. */
 export const MATH_PROJECT_PAGES: NavItem[] = [
   { key: "about", path: "about" },
   { key: "divisions", path: "divisions", site: "academy" },
@@ -103,6 +104,7 @@ export const MATH_PROJECT_PAGES: NavItem[] = [
   { key: "languages", path: "languages" },
   { key: "verification", path: "verification" },
   { key: "progress", path: "progress" },
+  { key: "privacy", path: "privacy" },
   { key: "source", path: "", site: "source" },
   OTHER_PROJECTS,
 ];
