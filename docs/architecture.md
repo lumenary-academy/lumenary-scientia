@@ -66,6 +66,7 @@ Lean source shown on the site is extracted from the `.lean` files by region mark
 | `/en/materials/`, `/en/materials/[slug]/` | Lumenary Materials: the course page and its lessons (English only) |
 | `/en/statistics/`, `/en/statistics/[slug]/` | Lumenary Statistics: the course page and its lessons (English only) |
 | `/[locale]/about/`, `/[locale]/contribute/` | Project pages |
+| `/[locale]/privacy/` | The privacy page: `content/pages/privacy/en.mdx`, in English in every locale with the translation notice; its date and contact address are in `src/lib/privacy.ts`. Keep it true of the code (`tests/privacy.test.ts`) |
 | `/[locale]/divisions/` | No page: the divisions page is on Lumenary Academy's site (see "Lumenary Academy, Lingua and Prep" below), and `vercel.json` redirects this old address there |
 | `/[locale]/lingua/…` | No pages: Lumenary Lingua has its own site, and `vercel.json` redirects these old addresses there |
 
